@@ -1,9 +1,11 @@
 import type { ArticleMeta } from '../types';
 
+import aiVi from '../content/articles/ai-ung-dung-san-xuat-van-hanh.vi.md?raw';
+import aiEn from '../content/articles/ai-ung-dung-san-xuat-van-hanh.en.md?raw';
+import mesVi from '../content/articles/tich-hop-erp-mes-san-xuat.vi.md?raw';
+import mesEn from '../content/articles/tich-hop-erp-mes-san-xuat.en.md?raw';
 import aribaVi from '../content/articles/tich-hop-ariba-ecc-cig.vi.md?raw';
 import aribaEn from '../content/articles/tich-hop-ariba-ecc-cig.en.md?raw';
-import amsVi from '../content/articles/quan-tri-ams-sap-san-xuat.vi.md?raw';
-import amsEn from '../content/articles/quan-tri-ams-sap-san-xuat.en.md?raw';
 import dataVi from '../content/articles/chuan-hoa-du-lieu-di-tru-erp.vi.md?raw';
 import dataEn from '../content/articles/chuan-hoa-du-lieu-di-tru-erp.en.md?raw';
 
@@ -14,62 +16,82 @@ import dataEn from '../content/articles/chuan-hoa-du-lieu-di-tru-erp.en.md?raw';
  */
 export const articles: ArticleMeta[] = [
   {
-    slug: 'tich-hop-ariba-ecc-cig',
+    slug: 'ai-ung-dung-san-xuat-van-hanh',
     title: {
-      vi: 'Kiến trúc tích hợp SAP Ariba ↔ ECC / S/4HANA qua CIG & PI/PO',
-      en: 'Integration Architecture: SAP Ariba ↔ ECC / S/4HANA via CIG & PI/PO',
+      vi: 'Ứng dụng AI & tự động hóa thực dụng trong sản xuất và vận hành đa hệ thống',
+      en: 'Applied AI & Pragmatic Automation in Multi-System Manufacturing Operations',
     },
     subtitle: {
-      vi: 'Ghi chép thực tế về đồng bộ nhà cung cấp (SLP), luồng PR/PO, hợp đồng và cách giám sát lỗi message hai chiều.',
-      en: 'Practical notes on SLP vendor sync, PR/PO and contract flows, and bidirectional message error monitoring.',
+      vi: 'Từ AI tra cứu SOP/FSD (RAG), tự động đối chiếu dữ liệu ERP–MES đến cảnh báo bất thường tồn kho, WIP và chi phí sản xuất.',
+      en: 'From internal RAG knowledge bases for SOP/FSDs to automated ERP–MES reconciliation and anomaly alerts across WIP, stock, and cost.',
     },
-    date: '2026-11-18',
-    category: { vi: 'SAP Ariba & Tích hợp', en: 'SAP Ariba & Integration' },
-    tags: ['Ariba', 'CIG', 'PI/PO', 'SLP'],
+    date: '2026-12-20',
+    category: { vi: 'AI & Vận hành', en: 'AI & Operations' },
+    tags: ['AI', 'Automation', 'Manufacturing', 'RAG'],
     readTimeMin: 6,
     featured: true,
     citation:
-      'Nguyen, Canh Tin (2026). "Kiến trúc tích hợp SAP Ariba ↔ ECC / S/4HANA qua CIG & PI/PO."',
+      'Nguyen, Canh Tin (2026). "Ứng dụng AI & tự động hóa thực dụng trong sản xuất và vận hành đa hệ thống." nguyencanhtin.github.io.',
+    fileVi: aiVi,
+    fileEn: aiEn,
+  },
+  {
+    slug: 'tich-hop-erp-mes-san-xuat',
+    title: {
+      vi: 'Kiến trúc tích hợp đa hệ thống sản xuất: ERP ↔ MES ↔ WMS theo thời gian thực',
+      en: 'Multi-System Manufacturing Architecture: Real-Time ERP ↔ MES ↔ WMS Integration',
+    },
+    subtitle: {
+      vi: 'Thiết kế luồng lệnh sản xuất (WO), BOM/Routing, ghi nhận WIP, tiêu hao nguyên vật liệu và truy xuất nguồn gốc lô (Lot Traceability).',
+      en: 'Designing work order (WO), BOM/Routing, WIP tracking, material consumption, and lot traceability flows across plant systems.',
+    },
+    date: '2026-11-28',
+    category: { vi: 'Sản xuất & MES', en: 'Manufacturing & MES' },
+    tags: ['MES', 'ERP', 'WMS', 'Integration'],
+    readTimeMin: 7,
+    featured: true,
+    citation:
+      'Nguyen, Canh Tin (2026). "Kiến trúc tích hợp đa hệ thống sản xuất: ERP ↔ MES ↔ WMS theo thời gian thực." nguyencanhtin.github.io.',
+    fileVi: mesVi,
+    fileEn: mesEn,
+  },
+  {
+    slug: 'tich-hop-ariba-ecc-cig',
+    title: {
+      vi: 'Kiến trúc tích hợp đa nền tảng Cloud ↔ On-Premise: Ariba, CIG & PI/PO',
+      en: 'Hybrid Cloud ↔ On-Premise Integration: SAP Ariba, CIG & PI/PO Architecture',
+    },
+    subtitle: {
+      vi: 'Kinh nghiệm vận hành đồng bộ nhà cung cấp (SLP), luồng PR/PO/Contract hai chiều và kiểm soát lỗi message qua 4 lớp.',
+      en: 'Lessons learned operating bidirectional SLP, PR/PO, and contract sync with four-layer message monitoring.',
+    },
+    date: '2026-10-18',
+    category: { vi: 'Cloud ↔ On-Prem', en: 'Cloud ↔ On-Prem' },
+    tags: ['Cloud', 'On-Premise', 'Ariba', 'CIG'],
+    readTimeMin: 6,
+    featured: false,
+    citation:
+      'Nguyen, Canh Tin (2026). "Kiến trúc tích hợp đa nền tảng Cloud ↔ On-Premise: Ariba, CIG & PI/PO." nguyencanhtin.github.io.',
     fileVi: aribaVi,
     fileEn: aribaEn,
   },
   {
-    slug: 'quan-tri-ams-sap-san-xuat',
-    title: {
-      vi: 'Kinh nghiệm vận hành AMS cho hệ thống SAP MM/SD/WM trong sản xuất',
-      en: 'Operating SAP MM/SD/WM AMS in Manufacturing & Energy Environments',
-    },
-    subtitle: {
-      vi: 'Từ phân loại sự cố, điều tra nguyên nhân gốc rễ (RCA) đến viết FSD và kiểm soát hồi quy khi rollout.',
-      en: 'From incident triage and root-cause analysis (RCA) to FSD authoring and rollout regression control.',
-    },
-    date: '2026-09-25',
-    category: { vi: 'SAP Logistics & AMS', en: 'SAP Logistics & AMS' },
-    tags: ['MM', 'SD', 'WM/EWM', 'AMS'],
-    readTimeMin: 5,
-    featured: true,
-    citation:
-      'Nguyen, Canh Tin (2026). "Kinh nghiệm vận hành AMS cho hệ thống SAP MM/SD/WM trong sản xuất."',
-    fileVi: amsVi,
-    fileEn: amsEn,
-  },
-  {
     slug: 'chuan-hoa-du-lieu-di-tru-erp',
     title: {
-      vi: 'Quy trình chuẩn hóa dữ liệu chủ & đối chiếu chéo khi triển khai ERP',
-      en: 'Master Data Standardization & Reconciliation in ERP Implementations',
+      vi: 'Quản trị dữ liệu chủ & đối chiếu chéo khi triển khai / chuyển đổi hệ thống ERP & MES',
+      en: 'Master Data Governance & Reconciliation Across ERP & MES Transformations',
     },
     subtitle: {
-      vi: 'Nguyên tắc làm sạch dữ liệu Vendor, Material và Contract trước khi chuyển đổi (cutover) và vận hành MDG.',
-      en: 'Principles for cleansing Vendor, Material, and Contract records before cutover and MDG governance.',
+      vi: 'Nguyên tắc làm sạch Vendor, Material, BOM và kiểm soát sai lệch số liệu trước kỳ Cutover và sau Go-live.',
+      en: 'Principles for cleansing Vendor, Material, and BOM records and reconciling variances before cutover and post go-live.',
     },
-    date: '2026-07-12',
-    category: { vi: 'Dữ liệu & Quản trị ERP', en: 'ERP Data & Governance' },
-    tags: ['MDG', 'Data Migration', 'Cutover', 'SAP'],
+    date: '2026-08-12',
+    category: { vi: 'Dữ liệu & Quản trị', en: 'Data & Governance' },
+    tags: ['MDG', 'Data Migration', 'Cutover', 'Operations'],
     readTimeMin: 5,
     featured: false,
     citation:
-      'Nguyen, Canh Tin (2026). "Quy trình chuẩn hóa dữ liệu chủ & đối chiếu chéo khi triển khai ERP."',
+      'Nguyen, Canh Tin (2026). "Quản trị dữ liệu chủ & đối chiếu chéo khi triển khai / chuyển đổi hệ thống ERP & MES." nguyencanhtin.github.io.',
     fileVi: dataVi,
     fileEn: dataEn,
   },
