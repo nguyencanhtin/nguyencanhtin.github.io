@@ -2,6 +2,8 @@ import type { ArticleMeta } from '../types';
 
 import aiVi from '../content/articles/ai-ung-dung-san-xuat-van-hanh.vi.md?raw';
 import aiEn from '../content/articles/ai-ung-dung-san-xuat-van-hanh.en.md?raw';
+import hrVi from '../content/articles/quan-ly-nhan-su-thong-minh-cloud-onpremise.vi.md?raw';
+import hrEn from '../content/articles/quan-ly-nhan-su-thong-minh-cloud-onpremise.en.md?raw';
 import mesVi from '../content/articles/tich-hop-erp-mes-san-xuat.vi.md?raw';
 import mesEn from '../content/articles/tich-hop-erp-mes-san-xuat.en.md?raw';
 import aribaVi from '../content/articles/tich-hop-ariba-ecc-cig.vi.md?raw';
@@ -15,6 +17,26 @@ import dataEn from '../content/articles/chuan-hoa-du-lieu-di-tru-erp.en.md?raw';
  * và khai báo thêm một mục tại đây.
  */
 export const articles: ArticleMeta[] = [
+  {
+    slug: 'quan-ly-nhan-su-thong-minh-cloud-onpremise',
+    title: {
+      vi: 'Quản lý nhân sự thông minh & tuyển dụng nhanh đa quốc gia (Cloud ↔ On-Premise): Bài học từ Techcombank',
+      en: 'Smart Multinational HR & Fast Recruiting (Cloud ↔ On-Premise): Lessons from Techcombank',
+    },
+    subtitle: {
+      vi: 'Kinh nghiệm thực tế triển khai SuccessFactors Recruiting (RCM), chuyển tiếp Onboarding 1.0 → 2.0 và kết nối dữ liệu nhân sự đa nền tảng.',
+      en: 'Practical lessons implementing SuccessFactors Recruiting (RCM), transitioning Onboarding 1.0 → 2.0, and integrating hybrid HR landscapes.',
+    },
+    date: '2026-12-23',
+    category: { vi: 'Nhân sự Thông minh & Cloud', en: 'Smart HR & Cloud' },
+    tags: ['SuccessFactors', 'Smart HR', 'Recruiting', 'Cloud ↔ On-Prem'],
+    readTimeMin: 6,
+    featured: true,
+    citation:
+      'Nguyen, Canh Tin (2026). "Quản lý nhân sự thông minh & tuyển dụng nhanh đa quốc gia (Cloud ↔ On-Premise): Bài học từ Techcombank." nguyencanhtin.github.io.',
+    fileVi: hrVi,
+    fileEn: hrEn,
+  },
   {
     slug: 'ai-ung-dung-san-xuat-van-hanh',
     title: {

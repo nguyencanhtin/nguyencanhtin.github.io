@@ -24,9 +24,9 @@ export const uiText = {
       about: 'Giới thiệu',
       certifications: 'Chứng chỉ & Ngôn ngữ',
       interests: 'Chủ đề nghiên cứu',
-      expertise: 'Năng lực cốt lõi: ERP · MES · Tích hợp · AI',
+      expertise: 'Năng lực cốt lõi: ERP · MES · Nhân sự thông minh · Tích hợp · AI',
       expertiseSubtitle:
-        'Bốn trụ cột quản trị vận hành và triển khai đa hệ thống, đa nền tảng từ Cloud đến On-Premise.',
+        'Sáu trụ cột quản trị vận hành và triển khai đa hệ thống, đa quốc gia từ Cloud đến On-Premise.',
       skills: 'Năng lực & Công cụ',
       featuredResearch: 'Bài viết & Ghi chép nghiên cứu',
       viewAllResearch: 'Xem tất cả bài viết',
@@ -99,9 +99,9 @@ export const uiText = {
       about: 'About',
       certifications: 'Certifications & Languages',
       interests: 'Research Focus',
-      expertise: 'Core Pillars: ERP · MES · Integration · AI',
+      expertise: 'Core Pillars: ERP · MES · Smart HR · Integration · AI',
       expertiseSubtitle:
-        'Four pillars for operating and delivering multi-system enterprise platforms from Cloud to On-Premise.',
+        'Six pillars for operating and delivering multinational, multi-system platforms from Cloud to On-Premise.',
       skills: 'Capabilities & Stack',
       featuredResearch: 'Research Notes & Articles',
       viewAllResearch: 'View all articles',

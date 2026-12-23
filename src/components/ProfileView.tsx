@@ -43,7 +43,7 @@ export function ProfileView({
   onNavigate,
   onOpenPalette,
 }: ProfileViewProps) {
-  const latestArticles = articles.slice(0, 4);
+  const latestArticles = articles.slice(0, 5);
 
   return (
     <div className="container">
@@ -117,7 +117,7 @@ export function ProfileView({
                 </div>
                 <div className="kv-row">
                   <span className="kv-key">{t.hero.focusLabel}</span>
-                  <span className="kv-val">ERP · MES · Cloud ↔ On-Prem · AI</span>
+                  <span className="kv-val">ERP · MES · Smart HR · Cloud · AI</span>
                 </div>
                 <div className="kv-row">
                   <span className="kv-key">{t.hero.articlesCount}</span>
@@ -216,7 +216,7 @@ export function ProfileView({
           <span className="mono section-cmd">sap --pillars</span>
         </div>
 
-        <div className="four-col">
+        <div className="three-col">
           {profile.expertise.map((pillar) => (
             <article key={pillar.command} className="panel panel-interactive pillar-card">
               <div className="pillar-index mono">{pillar.index}</div>
@@ -251,7 +251,7 @@ export function ProfileView({
           <span className="mono section-cmd">ls -la ~/engagements</span>
         </div>
 
-        <div className="two-col">
+        <div className="three-col">
           {profile.projects.map((project) => (
             <article key={project.id} className="panel panel-interactive project-card">
               <div className="project-head">

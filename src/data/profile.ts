@@ -2,7 +2,7 @@ import type { ProfileData } from '../types';
 
 /**
  * Hồ sơ cá nhân: Quản lý Hệ thống Doanh nghiệp, Vận hành Sản xuất (ERP/MES),
- * Tích hợp Đa nền tảng (Cloud ↔ On-Premise) & Ứng dụng AI trong Vận hành.
+ * Nhân sự Thông minh Đa quốc gia (Cloud ↔ On-Premise), Tích hợp Đa nền tảng & AI Ứng dụng.
  */
 export const profile: ProfileData = {
   name: 'Nguyễn Cảnh Tín',
@@ -17,25 +17,25 @@ export const profile: ProfileData = {
     en: 'Hanoi, Vietnam',
   },
   availability: {
-    vi: 'Sẵn sàng trao đổi quản trị hệ thống, sản xuất (ERP/MES) & AI ứng dụng',
-    en: 'Open to enterprise systems leadership, ERP/MES & applied AI collaboration',
+    vi: 'Sẵn sàng trao đổi quản trị hệ thống (ERP/MES/HR), tích hợp đa nền tảng & AI ứng dụng',
+    en: 'Open to enterprise systems leadership (ERP/MES/HR), hybrid integration & applied AI',
   },
   tagline: {
-    vi: 'Quản lý ERP & Hệ thống Sản xuất (MES) · Tích hợp Đa nền tảng (Cloud ↔ On-Prem) · AI Vận hành',
-    en: 'ERP & Manufacturing Systems Manager (MES) · Hybrid Integration (Cloud ↔ On-Prem) · Applied AI',
+    vi: 'Quản lý ERP · MES · Nhân sự Thông minh (Cloud ↔ On-Prem) · Tích hợp Đa nền tảng · AI Vận hành',
+    en: 'ERP · MES · Smart HR (Cloud ↔ On-Prem) · Hybrid Integration · Applied AI Manager',
   },
   heroHeadline: {
-    vi: 'Kết nối AI, Sản xuất, MES & ERP thành một kiến trúc vận hành thống nhất từ Cloud đến On-Premise.',
-    en: 'Unifying AI, Manufacturing, MES & ERP into resilient operations from Cloud to On-Premise.',
+    vi: 'Kết nối AI, Sản xuất (MES/ERP), Nhân sự Thông minh & Tích hợp đa nền tảng từ Cloud đến On-Premise.',
+    en: 'Unifying AI, Manufacturing (MES/ERP), Smart HR & Hybrid Integration from Cloud to On-Premise.',
   },
   bio: [
     {
-      vi: 'Với hơn 8 năm quản lý vận hành và triển khai các hệ thống doanh nghiệp quy mô lớn trong sản xuất, năng lượng, viễn thông và bán lẻ, tôi tập trung giải quyết bài toán cốt lõi: kết nối liền mạch nhiều hệ thống (ERP, MES, WMS, Mua hàng, Nhân sự, Báo cáo quản trị) trên cả hạ tầng Cloud lẫn On-Premise.',
-      en: 'With 8+ years leading enterprise system operations and implementations across manufacturing, energy, telecom, and retail, I focus on a core challenge: seamlessly connecting ERP, MES, WMS, Procurement, HR, and Analytics across both Cloud and On-Premise environments.',
+      vi: 'Với hơn 8 năm quản lý vận hành và triển khai các hệ thống doanh nghiệp quy mô lớn trong sản xuất, năng lượng, ngân hàng, viễn thông và bán lẻ, tôi tập trung xây dựng kiến trúc kết nối liền mạch nhiều hệ thống (ERP, MES, WMS, Mua hàng, Nhân sự thông minh, Báo cáo BI) trên cả hạ tầng Cloud lẫn On-Premise.',
+      en: 'With 8+ years leading enterprise system operations and implementations across manufacturing, energy, banking, telecom, and retail, I focus on seamlessly connecting ERP, MES, WMS, Procurement, Smart HR, and BI Analytics across both Cloud and On-Premise environments.',
     },
     {
-      vi: 'Tôi kết hợp kinh nghiệm quản trị quy trình sản xuất & chuỗi cung ứng (SAP S/4HANA/ECC, Ariba, SuccessFactors, MM/SD/PP/WM/EWM/PS) với kiến trúc tích hợp đa nền tảng (PI/PO, CIG, API/Middleware, ETL) và các giải pháp AI/tự động hóa thực dụng để giảm thao tác thủ công, chuẩn hóa dữ liệu theo thời gian thực và nâng cao chất lượng ra quyết định vận hành.',
-      en: 'I combine deep operations & supply chain expertise (SAP S/4HANA/ECC, Ariba, SuccessFactors, MM/SD/PP/WM/EWM/PS) with hybrid integration architecture (PI/PO, CIG, APIs/Middleware, ETL) and pragmatic AI automation to eliminate manual bottlenecks, align real-time data, and sharpen operational decisions.',
+      vi: 'Bên cạnh sản xuất và chuỗi cung ứng (SAP S/4HANA/ECC, MES, Ariba, MM/SD/PP/WM/EWM/PS), tôi có kinh nghiệm triển khai quản lý nhân sự thông minh đa quốc gia (SuccessFactors RCM/ONB 2.0, HCM Time & Payroll), kết hợp tích hợp đa nền tảng (PI/PO, CIG, API/Middleware) và AI/tự động hóa giúp tuyển dụng nhanh hơn, vận hành tinh gọn và ra quyết định chính xác.',
+      en: 'Beyond manufacturing and supply chain (SAP S/4HANA/ECC, MES, Ariba, MM/SD/PP/WM/EWM/PS), I deliver smart multinational HR platforms (SuccessFactors RCM/ONB 2.0, HCM Time & Payroll), hybrid integration (PI/PO, CIG, APIs/Middleware), and applied AI to accelerate recruiting, streamline operations, and improve decision quality.',
     },
   ],
   certifications: [
@@ -64,20 +64,20 @@ export const profile: ProfileData = {
   ],
   researchInterests: [
     {
-      vi: 'Ứng dụng AI, AI Agent & tự động hóa quy trình trong sản xuất và vận hành doanh nghiệp',
-      en: 'Applied AI, AI agents, and workflow automation for manufacturing and operations',
+      vi: 'Ứng dụng AI, AI Agent & tự động hóa quy trình trong sản xuất, tuyển dụng và vận hành',
+      en: 'Applied AI, AI agents, and workflow automation for manufacturing, recruiting & ops',
+    },
+    {
+      vi: 'Quản lý nhân sự thông minh đa quốc gia & tuyển dụng nhanh trên Cloud ↔ On-Premise',
+      en: 'Smart multinational HR management & fast recruiting across Cloud ↔ On-Premise',
     },
     {
       vi: 'Kiến trúc tích hợp đa hệ thống sản xuất: ERP ↔ MES ↔ WMS ↔ QMS ↔ EAM',
       en: 'Multi-system manufacturing integration: ERP ↔ MES ↔ WMS ↔ QMS ↔ EAM',
     },
     {
-      vi: 'Kết nối lai Cloud ↔ On-Premise (SaaS, API/Webhook, PI/PO, CIG, ETL & Data Sync)',
-      en: 'Hybrid Cloud ↔ On-Premise architectures (SaaS, APIs/Webhooks, PI/PO, CIG, ETL & sync)',
-    },
-    {
-      vi: 'Quản trị dữ liệu chủ (MDG), đối chiếu chéo đa hệ thống & điều hành SLA/AMS',
-      en: 'Master data governance (MDG), cross-system reconciliation, and SLA/AMS governance',
+      vi: 'Kết nối lai Cloud ↔ On-Premise, quản trị dữ liệu chủ (MDG) & điều hành SLA/AMS',
+      en: 'Hybrid Cloud ↔ On-Premise integration, master data governance (MDG) & SLA/AMS',
     },
   ],
   stats: [
@@ -91,8 +91,8 @@ export const profile: ProfileData = {
     {
       value: '10+',
       label: {
-        vi: 'Hệ thống ERP / MES / Cloud',
-        en: 'ERP / MES / Cloud programs',
+        vi: 'Chương trình ERP / MES / HR / Cloud',
+        en: 'ERP / MES / HR / Cloud programs',
       },
     },
     {
@@ -105,8 +105,8 @@ export const profile: ProfileData = {
     {
       value: 'AI+Ops',
       label: {
-        vi: 'Tự động hóa & phân tích dữ liệu',
-        en: 'Automation & ops intelligence',
+        vi: 'Tự động hóa sản xuất & nhân sự',
+        en: 'Manufacturing & HR intelligence',
       },
     },
   ],
@@ -118,10 +118,10 @@ export const profile: ProfileData = {
       items: [
         { vi: 'Chiến lược, rollout & quản trị vận hành ERP đa nhà máy', en: 'Multi-site ERP strategy, rollout & operations governance' },
         { vi: 'SAP S/4HANA & ECC (MM, SD, PP, WM/EWM, PS, FI/CO/FM)', en: 'SAP S/4HANA & ECC (MM, SD, PP, WM/EWM, PS, FI/CO/FM)' },
-        { vi: 'Chuỗi cung ứng, mua hàng (Ariba) & nhân sự (SF/HCM)', en: 'Supply chain, procurement (Ariba) & HR (SF/HCM)' },
-        { vi: 'Quản trị AMS, SLA, RCA & tối ưu chi phí vận hành', en: 'AMS, SLA, RCA governance & operational optimization' },
+        { vi: 'Chuỗi cung ứng, mua hàng chiến lược (SAP Ariba) & EAM', en: 'Supply chain, strategic procurement (SAP Ariba) & EAM' },
+        { vi: 'Điều hành AMS, kiểm soát SLA & tối ưu chi phí vận hành', en: 'AMS governance, SLA tracking & cost optimization' },
       ],
-      modules: ['S/4HANA', 'Ariba', 'SuccessFactors', 'AMS/SLA'],
+      modules: ['S/4HANA', 'Ariba', 'EAM', 'AMS/SLA'],
     },
     {
       index: '02',
@@ -131,33 +131,57 @@ export const profile: ProfileData = {
         { vi: 'Đồng bộ ERP ↔ MES theo thời gian thực (WO, BOM, Routing)', en: 'Real-time ERP ↔ MES sync (WO, BOM, Routing)' },
         { vi: 'Quản lý WIP, tiêu hao NVL, nhập xuất kho & truy xuất lô', en: 'WIP tracking, material consumption, WMS & lot traceability' },
         { vi: 'Kiểm soát tiến độ sản xuất, năng suất & chất lượng (IT/OT)', en: 'Production scheduling, efficiency & quality control (IT/OT)' },
-        { vi: 'Chuẩn hóa quy trình nhà máy & quản trị tài sản (EAM)', en: 'Shop-floor standardization & asset management (EAM)' },
+        { vi: 'Chuẩn hóa quy trình nhà máy & quản trị thiết bị/tài sản', en: 'Shop-floor standardization & asset lifecycle control' },
       ],
       modules: ['MES', 'WIP/BOM', 'WMS/EWM', 'IT/OT'],
     },
     {
       index: '03',
+      title: 'Nhân sự Thông minh & Đa quốc gia',
+      command: 'smart-hr',
+      items: [
+        { vi: 'Quản trị nhân sự lai Cloud ↔ On-Premise đa quốc gia, đa múi giờ', en: 'Hybrid Cloud ↔ On-Premise HR for multinational workforces' },
+        { vi: 'Tuyển dụng thông minh & nhanh chóng (SuccessFactors RCM, ONB 2.0)', en: 'Smart, fast recruiting & onboarding (SuccessFactors RCM, ONB 2.0)' },
+        { vi: 'Quản lý chấm công, ca kíp & tính lương đa pháp nhân (HCM Time/Payroll)', en: 'Multi-entity time, shift scheduling & payroll (HCM Time/Payroll)' },
+        { vi: 'Tự động hóa luồng phê duyệt & đồng bộ dữ liệu nhân sự xuyên biên giới', en: 'Automated approvals & cross-border employee data sync' },
+      ],
+      modules: ['RCM', 'ONB 2.0', 'HCM Time', 'Payroll'],
+    },
+    {
+      index: '04',
       title: 'Tích hợp Cloud ↔ On-Premise',
       command: 'integration',
       items: [
-        { vi: 'Kiến trúc lai giữa SaaS Cloud và hệ thống On-Premise', en: 'Hybrid architecture bridging Cloud SaaS & On-Premise' },
+        { vi: 'Kiến trúc lai giữa nền tảng Cloud SaaS và hệ thống On-Premise', en: 'Hybrid architecture bridging Cloud SaaS & On-Premise' },
         { vi: 'SAP PI/PO, CIG, REST API, Webhook & Middleware/ETL', en: 'SAP PI/PO, CIG, REST APIs, Webhooks & Middleware/ETL' },
         { vi: 'Giám sát message, hàng đợi lỗi & đối chiếu dữ liệu chéo', en: 'Message monitoring, queue recovery & reconciliation' },
-        { vi: 'Quản trị dữ liệu chủ (MDG) & đồng bộ đa nền tảng', en: 'Master data governance (MDG) & cross-platform sync' },
+        { vi: 'Kết nối đa hệ thống sản xuất, kho vận, mua hàng, HR & BI', en: 'Cross-connecting plant, WMS, procurement, HR & BI systems' },
       ],
       modules: ['Cloud', 'On-Prem', 'PI/PO & CIG', 'API/ETL'],
     },
     {
-      index: '04',
+      index: '05',
       title: 'AI Ứng dụng & Tự động hóa',
       command: 'applied-ai',
       items: [
         { vi: 'AI Agent & workflow tự động hóa báo cáo, cảnh báo vận hành', en: 'AI agents & automated operational reporting/alerts' },
+        { vi: 'Hỗ trợ sàng lọc hồ sơ, tóm tắt phỏng vấn & tra cứu chính sách HR', en: 'AI-assisted screening, interview summaries & HR policy lookup' },
         { vi: 'Hệ tri thức nội bộ (RAG) tra cứu SOP, FSD & xử lý sự cố', en: 'Internal RAG knowledge bases for SOPs, FSDs & triage' },
-        { vi: 'Đối chiếu bất thường dữ liệu sản xuất, tồn kho & chi phí', en: 'Anomaly detection across production, stock & cost data' },
-        { vi: 'Kết hợp phân tích dữ liệu (SQL/Python) hỗ trợ lãnh đạo', en: 'Data analytics (SQL/Python) for decision support' },
+        { vi: 'Phát hiện bất thường dữ liệu sản xuất, tồn kho, chấm công & chi phí', en: 'Anomaly detection across plant, stock, attendance & cost data' },
       ],
       modules: ['AI Agents', 'RAG', 'Automation', 'Analytics'],
+    },
+    {
+      index: '06',
+      title: 'Dữ liệu Chủ & Quản trị Chuyển đổi',
+      command: 'governance',
+      items: [
+        { vi: 'Quản trị dữ liệu chủ (MDG): Material, Vendor, BOM, Employee', en: 'Master data governance (MDG): Material, Vendor, BOM, Employee' },
+        { vi: 'Di trú dữ liệu, Dry-run, Cutover & đối chiếu chéo sau Go-live', en: 'Data migration, dry-runs, cutover & post go-live reconciliation' },
+        { vi: 'Phân tích Fit/Gap, Blueprint, FSD & điều phối UAT đa phòng ban', en: 'Fit/Gap, Blueprint, FSD authoring & cross-team UAT leadership' },
+        { vi: 'Đào tạo người dùng, quản trị thay đổi & phân tích nguyên nhân gốc rễ', en: 'User enablement, change management & root-cause analysis (RCA)' },
+      ],
+      modules: ['MDG', 'Migration', 'Fit/Gap', 'RCA'],
     },
   ],
   asciiBadge: [
@@ -200,14 +224,14 @@ export const profile: ProfileData = {
       items: ['ERP Strategy', 'MES Integration', 'WMS / EWM', 'S/4HANA & ECC', 'MM / SD / PP / PS', 'EAM', 'AMS / SLA'],
     },
     {
-      category: { vi: 'Tích hợp Đa nền tảng', en: 'Hybrid Integration & Cloud' },
-      command: 'integration',
-      items: ['Cloud ↔ On-Prem', 'SAP Ariba', 'CIG', 'PI / PO', 'REST API', 'ETL / Sync Pipelines', 'MDG', 'SuccessFactors'],
+      category: { vi: 'Nhân sự Thông minh & Tích hợp', en: 'Smart HR & Hybrid Integration' },
+      command: 'hr-integration',
+      items: ['SuccessFactors RCM/ONB', 'HCM Time & Payroll', 'Cloud ↔ On-Prem', 'SAP Ariba', 'CIG / PI / PO', 'REST API / ETL', 'MDG'],
     },
     {
       category: { vi: 'AI Ứng dụng & Dữ liệu', en: 'Applied AI & Data' },
       command: 'ai-data',
-      items: ['AI Workflows & Agents', 'RAG / Knowledge Ops', 'SQL & Python', 'Data Reconciliation', 'Root Cause Analysis', 'Automation'],
+      items: ['AI Workflows & Agents', 'RAG / Knowledge Ops', 'Smart Recruiting Ops', 'SQL & Python', 'Data Reconciliation', 'Automation'],
     },
   ],
   projects: [
@@ -218,10 +242,10 @@ export const profile: ProfileData = {
       year: '2025 — Present',
       status: 'active',
       summary: {
-        vi: 'Điều hành và tích hợp đa hệ thống sản xuất – vận hành (ERP, MES, WMS, nhân sự, mua hàng & báo cáo BI) theo mô hình lai Cloud ↔ On-Premise, kết hợp tự động hóa kiểm soát tồn kho, WIP và cảnh báo AI.',
-        en: 'Leading multi-system manufacturing & operations integration (ERP, MES, WMS, HR, procurement & BI) across hybrid Cloud ↔ On-Premise platforms with automated WIP/inventory checks and AI alerts.',
+        vi: 'Điều hành và tích hợp đa hệ thống sản xuất – vận hành (ERP, MES, WMS, nhân sự, mua hàng & BI) theo mô hình lai Cloud ↔ On-Premise, kết hợp tự động hóa kiểm soát tồn kho, WIP và cảnh báo AI.',
+        en: 'Leading multi-system manufacturing & operations integration (ERP, MES, WMS, HR, procurement & BI) across hybrid Cloud ↔ On-Premise platforms with automated WIP/stock checks and AI alerts.',
       },
-      tech: ['ERP', 'MES', 'Cloud ↔ On-Prem', 'API/Sync', 'AI Automation'],
+      tech: ['ERP', 'MES', 'Cloud ↔ On-Prem', 'AI Automation'],
     },
     {
       id: 'nsrp-ariba-ams',
@@ -233,7 +257,7 @@ export const profile: ProfileData = {
         vi: 'Quản trị vận hành và tích hợp hai chiều giữa nền tảng Cloud (SAP Ariba: SLP, Sourcing, Contract) và hệ thống On-Premise (ECC qua PI/PO/CIG) cho tổ hợp lọc hóa dầu quy mô lớn.',
         en: 'Operating and governing bidirectional integration between Cloud (SAP Ariba: SLP, Sourcing, Contract) and On-Premise (ECC via PI/PO/CIG) for a large-scale refinery complex.',
       },
-      tech: ['Cloud ↔ On-Prem', 'SAP Ariba', 'CIG', 'PI/PO', 'FI/CO/MM/SD'],
+      tech: ['Cloud ↔ On-Prem', 'Ariba', 'CIG', 'PI/PO'],
     },
     {
       id: 'honda-vietnam-ams',
@@ -242,10 +266,22 @@ export const profile: ProfileData = {
       year: '2022 — Present',
       status: 'active',
       summary: {
-        vi: 'Triển khai mở rộng (rollout), phân tích FSD và xử lý sự cố gốc rễ cho các luồng sản xuất, vật tư, bán hàng & kho vận (MM/SD/WM/EWM) trong môi trường sản xuất ô tô – xe máy.',
+        vi: 'Triển khai mở rộng (rollout), phân tích FSD và xử lý sự cố gốc rễ cho các luồng sản xuất, vật tư, bán hàng & kho vận (MM/SD/WM/EWM) trong nhà máy ô tô – xe máy.',
         en: 'Rollout delivery, FSD authoring, and root-cause troubleshooting across manufacturing logistics and warehousing (MM/SD/WM/EWM) in high-volume automotive production.',
       },
-      tech: ['Manufacturing', 'MM/SD', 'WM/EWM', 'AMS', 'FSD'],
+      tech: ['Manufacturing', 'MM/SD', 'WM/EWM', 'AMS'],
+    },
+    {
+      id: 'smart-hr-multinational',
+      name: 'smart-hr-cloud-onprem',
+      client: 'Techcombank & SK Group',
+      year: '2020 — Present',
+      status: 'active',
+      summary: {
+        vi: 'Triển khai tuyển dụng & onboarding thông minh trên Cloud (SuccessFactors RCM & ONB 1.0/2.0) kết hợp vận hành HCM Time Management & Payroll đa quốc gia / đa pháp nhân.',
+        en: 'Delivered smart Cloud recruiting & onboarding (SuccessFactors RCM & ONB 1.0/2.0) alongside multinational / multi-entity HCM Time Management & Payroll operations.',
+      },
+      tech: ['SuccessFactors', 'RCM/ONB 2.0', 'HCM Time', 'Payroll'],
     },
     {
       id: 'viettel-sap-transform',
@@ -254,10 +290,22 @@ export const profile: ProfileData = {
       year: '2020 — 2021',
       status: 'archived',
       summary: {
-        vi: 'Tham gia chương trình chuyển đổi số & ERP quy mô tập đoàn: xây dựng blueprint, cấu hình giải pháp S/4HANA PS & Ariba, kiểm thử UAT và hỗ trợ vận hành sau Go-live.',
+        vi: 'Tham gia chương trình chuyển đổi số & ERP quy mô tập đoàn: xây dựng blueprint, cấu hình S/4HANA PS & Ariba, kiểm thử UAT và hỗ trợ Go-live.',
         en: 'Contributed to the group-wide digital & ERP transformation: blueprinting, S/4HANA PS & Ariba configuration, UAT training, and post go-live stabilization.',
       },
-      tech: ['Transformation', 'S/4HANA PS', 'Ariba', 'UAT', 'Go-live'],
+      tech: ['Transformation', 'S/4HANA PS', 'Ariba', 'UAT'],
+    },
+    {
+      id: 'bangladesh-energy-erp-eam',
+      name: 'international-energy-erp-eam',
+      client: 'GTCL & EGCB (Bangladesh)',
+      year: '2016 — 2020',
+      status: 'archived',
+      summary: {
+        vi: 'Triển khai quốc tế hệ thống ERP/EAM quản trị dự án, vật tư và tài sản năng lượng cho hai tập đoàn năng lượng quốc gia tại Bangladesh.',
+        en: 'International ERP/EAM implementations governing projects, procurement, and energy assets for two national utilities in Bangladesh.',
+      },
+      tech: ['ERP/EAM', 'SAP PS', 'MM', 'Multinational'],
     },
   ],
   experience: [
@@ -270,10 +318,10 @@ export const profile: ProfileData = {
       organization: 'Manufacturing Enterprise',
       location: { vi: 'Hà Nội', en: 'Hanoi' },
       description: {
-        vi: 'Lãnh đạo chiến lược & vận hành đa hệ thống (ERP, MES, WMS, HR, BI) kết nối từ Cloud đến On-Premise; thúc đẩy chuẩn hóa dữ liệu liên phòng ban và ứng dụng AI/tự động hóa vào giám sát sản xuất, đối chiếu chi phí và hỗ trợ ra quyết định.',
-        en: 'Leading multi-system strategy & operations (ERP, MES, WMS, HR, BI) spanning Cloud and On-Premise; driving cross-functional data standardization and applying AI/automation to shop-floor monitoring, cost reconciliation, and decision support.',
+        vi: 'Lãnh đạo chiến lược & vận hành đa hệ thống (ERP, MES, WMS, HR thông minh, BI) kết nối từ Cloud đến On-Premise; thúc đẩy chuẩn hóa dữ liệu liên phòng ban và ứng dụng AI/tự động hóa vào giám sát sản xuất, nhân sự, đối chiếu chi phí và hỗ trợ ra quyết định.',
+        en: 'Leading multi-system strategy & operations (ERP, MES, WMS, smart HR, BI) spanning Cloud and On-Premise; driving cross-functional data standardization and applying AI/automation to shop-floor monitoring, workforce ops, cost reconciliation, and decision support.',
       },
-      tags: ['ERP', 'MES', 'Hybrid Integration', 'Applied AI', 'Leadership'],
+      tags: ['ERP', 'MES', 'Smart HR', 'Cloud ↔ On-Prem', 'Applied AI'],
     },
     {
       period: '2024 — Present',
@@ -292,14 +340,14 @@ export const profile: ProfileData = {
     {
       period: '2022 — Present',
       role: {
-        vi: 'Chuyên viên Tư vấn Vận hành Sản xuất & Logistics (SAP MM / SD / EWM)',
-        en: 'Manufacturing Logistics & SAP MM / SD / EWM Consultant',
+        vi: 'Chuyên viên Tư vấn Vận hành Sản xuất & HCM (SAP MM / SD / EWM / HCM)',
+        en: 'Manufacturing Logistics & HCM Consultant (MM / SD / EWM / HCM)',
       },
       organization: 'FPT Software',
       location: { vi: 'Hà Nội', en: 'Hanoi' },
       description: {
-        vi: 'Vận hành AMS & rollout cho Honda Vietnam (sản xuất, vật tư, kho vận MM/SD/WM/EWM); tham gia dự án SK Group HCM (Quản lý thời gian & Tính lương).',
-        en: 'AMS and rollout delivery for Honda Vietnam (manufacturing logistics & warehousing MM/SD/WM/EWM); supported SK Group HCM (Time & Payroll).',
+        vi: 'Vận hành AMS & rollout cho Honda Vietnam (sản xuất, vật tư, kho vận MM/SD/WM/EWM); tham gia dự án SK Group HCM (Quản lý thời gian & Tính lương đa quốc gia).',
+        en: 'AMS and rollout delivery for Honda Vietnam (manufacturing logistics & warehousing MM/SD/WM/EWM); supported SK Group HCM (multinational Time & Payroll).',
       },
       tags: ['Manufacturing', 'MM/SD', 'WM/EWM', 'HCM'],
     },
@@ -318,18 +366,18 @@ export const profile: ProfileData = {
       tags: ['MM/SD/PP', 'Retail/F&B', 'AMS'],
     },
     {
-      period: '2021 — 2022',
+      period: '2020 — 2022',
       role: {
-        vi: 'Chuyên viên Tư vấn Cloud HR (SAP SuccessFactors)',
-        en: 'Cloud HR Consultant (SAP SuccessFactors)',
+        vi: 'Chuyên viên Tư vấn Cloud HR & Tuyển dụng Thông minh (SuccessFactors)',
+        en: 'Cloud HR & Smart Recruiting Consultant (SuccessFactors)',
       },
-      organization: 'HR Path Vietnam',
+      organization: 'HR Path Vietnam & FPT Information System — Techcombank',
       location: { vi: 'Hà Nội', en: 'Hanoi' },
       description: {
-        vi: 'Triển khai trọn vòng đời nền tảng Cloud Tuyển dụng (RCM) và Onboarding 2.0 cho Techcombank.',
-        en: 'Full-cycle implementation of Cloud Recruiting (RCM) and Onboarding 2.0 for Techcombank.',
+        vi: 'Triển khai trọn vòng đời hai giai đoạn cho Techcombank: Tuyển dụng (RCM) & Onboarding 1.0 (FPT IS, 2020) và nâng cấp/triển khai RCM & Onboarding 2.0 (HR Path, 2021–2022) — giúp rút ngắn chu trình tuyển dụng, số hóa trải nghiệm ứng viên và sẵn sàng đồng bộ với hệ thống lõi On-Premise.',
+        en: 'Delivered two full-cycle phases for Techcombank: Recruiting (RCM) & Onboarding 1.0 (FPT IS, 2020) and RCM & Onboarding 2.0 (HR Path, 2021–2022) — accelerating hiring velocity, digitizing candidate onboarding, and bridging Cloud HR with core On-Premise systems.',
       },
-      tags: ['Cloud SaaS', 'SuccessFactors', 'RCM', 'ONB 2.0'],
+      tags: ['Techcombank', 'Cloud HR', 'RCM', 'ONB 1.0 / 2.0'],
     },
     {
       period: '2020 — 2021',
@@ -357,7 +405,7 @@ export const profile: ProfileData = {
         vi: 'Triển khai quốc tế hệ thống ERP/EAM quản trị tài sản & dự án năng lượng cho GTCL (Truyền tải Khí) và EGCB (Phát điện Bangladesh).',
         en: 'International ERP/EAM implementations for Gas Transmission Company Limited (GTCL) & Electricity Generation Company of Bangladesh (EGCB).',
       },
-      tags: ['ERP/EAM', 'SAP PS', 'MM', 'Energy'],
+      tags: ['ERP/EAM', 'SAP PS', 'MM', 'Multinational'],
     },
   ],
   education: [
