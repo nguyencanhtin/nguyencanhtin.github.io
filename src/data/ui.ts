@@ -1,0 +1,156 @@
+import type { Lang } from '../types';
+
+export const uiText = {
+  vi: {
+    nav: {
+      home: 'profile',
+      research: 'research/',
+      projects: 'projects',
+      about: 'whoami',
+      contact: 'contact',
+    },
+    hero: {
+      greeting: 'Xin chào, tôi là',
+      readResearch: 'Đọc bài nghiên cứu',
+      viewExperience: 'Xem kinh nghiệm',
+      quickCmd: 'Lệnh nhanh (Ctrl+K)',
+      statusLabel: 'TRẠNG THÁI',
+      locationLabel: 'ĐỊA ĐIỂM',
+      focusLabel: 'CHỨNG CHỈ',
+      articlesCount: 'BÀI VIẾT',
+      projectsCount: 'DỰ ÁN',
+    },
+    sections: {
+      about: 'Giới thiệu',
+      certifications: 'Chứng chỉ & Ngôn ngữ',
+      interests: 'Chủ đề nghiên cứu',
+      expertise: 'Chuyên môn trên toàn hệ sinh thái SAP',
+      expertiseSubtitle:
+        'Bốn trụ cột thực hành được tôi luyện qua gần một thập kỷ triển khai & vận hành thực tế.',
+      skills: 'Năng lực & Công cụ',
+      featuredResearch: 'Bài viết & Ghi chép nghiên cứu',
+      viewAllResearch: 'Xem tất cả bài viết',
+      projects: 'Dự án tiêu biểu',
+      experience: 'Kinh nghiệm làm việc',
+      education: 'Học vấn',
+      contact: 'Liên hệ',
+      contactHeadline:
+        'Đang lên kế hoạch triển khai SAP, tích hợp Ariba hay tái cấu trúc ERP?',
+      contactNote:
+        'Sẵn sàng trao đổi về vai trò lãnh đạo ERP, tư vấn giải pháp và hợp tác nghiên cứu — làm việc từ xa hoặc tại chỗ tại APAC và châu Âu.',
+    },
+    research: {
+      title: 'Nghiên cứu & Ghi chép ERP / SAP',
+      subtitle:
+        'Tổng hợp các bài phân tích kiến trúc, kinh nghiệm vận hành AMS và chuẩn hóa dữ liệu được viết bằng Markdown.',
+      searchPlaceholder: 'Tìm theo tiêu đề, từ khóa, thẻ...',
+      allTags: 'Tất cả',
+      empty: 'Không tìm thấy bài viết phù hợp.',
+      readMore: 'Đọc bài',
+      minRead: 'phút đọc',
+      backToList: 'Quay lại danh sách',
+      toc: 'Mục lục',
+      published: 'Xuất bản',
+      updated: 'Cập nhật',
+      copyLink: 'Sao chép liên kết',
+      copied: 'Đã sao chép',
+      print: 'In / Lưu PDF',
+      citation: 'Trích dẫn',
+      nextArticle: 'Bài viết khác',
+      featured: 'Nổi bật',
+      codeCopied: 'Đã chép',
+      copyCode: 'Chép',
+    },
+    palette: {
+      title: 'Terminal Command Palette',
+      placeholder: 'Nhập lệnh: help, whoami, ls research, lang en, theme, contact...',
+      hint: 'Nhấn Enter để chạy • Esc để đóng',
+      welcome: 'Gõ "help" để xem các lệnh được hỗ trợ.',
+    },
+    footer: {
+      builtWith: 'SAP S/4HANA · Ariba · SuccessFactors · GitHub Pages',
+    },
+    status: {
+      active: 'đang vận hành',
+      research: 'nghiên cứu',
+      archived: 'hoàn thành',
+    },
+  },
+  en: {
+    nav: {
+      home: 'profile',
+      research: 'research/',
+      projects: 'projects',
+      about: 'whoami',
+      contact: 'contact',
+    },
+    hero: {
+      greeting: 'Hi, I am',
+      readResearch: 'Read research',
+      viewExperience: 'View experience',
+      quickCmd: 'Command bar (Ctrl+K)',
+      statusLabel: 'STATUS',
+      locationLabel: 'LOCATION',
+      focusLabel: 'CERTIFIED',
+      articlesCount: 'ARTICLES',
+      projectsCount: 'ENGAGEMENTS',
+    },
+    sections: {
+      about: 'About',
+      certifications: 'Certifications & Languages',
+      interests: 'Research Focus',
+      expertise: 'Expertise across the SAP Ecosystem',
+      expertiseSubtitle:
+        'Four core practice pillars honed through nearly a decade of real-world delivery and operations.',
+      skills: 'Capabilities & Modules',
+      featuredResearch: 'Research Notes & Articles',
+      viewAllResearch: 'View all articles',
+      projects: 'Key Engagements',
+      experience: 'Experience Timeline',
+      education: 'Education',
+      contact: 'Contact',
+      contactHeadline:
+        'Planning an SAP rollout, Ariba integration, or ERP transformation?',
+      contactNote:
+        'Open to ERP leadership roles, advisory discussions, and research collaboration — remote or on-site across APAC and Europe.',
+    },
+    research: {
+      title: 'ERP & SAP Research Notes',
+      subtitle:
+        'Technical analyses, AMS operational playbooks, and data standardization notes authored in Markdown.',
+      searchPlaceholder: 'Filter by title, keyword, tag...',
+      allTags: 'All',
+      empty: 'No matching articles found.',
+      readMore: 'Read article',
+      minRead: 'min read',
+      backToList: 'Back to index',
+      toc: 'Table of contents',
+      published: 'Published',
+      updated: 'Updated',
+      copyLink: 'Copy link',
+      copied: 'Copied',
+      print: 'Print / Save PDF',
+      citation: 'Citation',
+      nextArticle: 'More articles',
+      featured: 'Featured',
+      codeCopied: 'Copied',
+      copyCode: 'Copy',
+    },
+    palette: {
+      title: 'Terminal Command Palette',
+      placeholder: 'Type a command: help, whoami, ls research, lang vi, theme, contact...',
+      hint: 'Press Enter to execute • Esc to close',
+      welcome: 'Type "help" to see available commands.',
+    },
+    footer: {
+      builtWith: 'SAP S/4HANA · Ariba · SuccessFactors · GitHub Pages',
+    },
+    status: {
+      active: 'active',
+      research: 'research',
+      archived: 'completed',
+    },
+  },
+} satisfies Record<Lang, unknown>;
+
+export type UIStrings = typeof uiText.vi;

@@ -1,0 +1,13 @@
+node_modules
+dist
+dist-ssr
+*.local
+.DS_Store
+.env
+.env.*
+!.env.example
+
+# Raw reference files / personal CVs (keep local unless intentionally published)
+*.pdf
+Canh Tin Nguyen — ERP Manager.html
+Canh Tin Nguyen — ERP Manager_files/
