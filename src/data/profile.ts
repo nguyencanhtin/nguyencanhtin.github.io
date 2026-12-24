@@ -30,8 +30,8 @@ export const profile: ProfileData = {
   },
   bio: [
     {
-      vi: 'Với hơn 8 năm quản lý vận hành và triển khai các hệ thống doanh nghiệp quy mô lớn trong sản xuất, năng lượng, ngân hàng, viễn thông và bán lẻ, tôi tập trung xây dựng kiến trúc kết nối liền mạch nhiều hệ thống (ERP, MES, WMS, Mua hàng, Nhân sự thông minh, Báo cáo BI) trên cả hạ tầng Cloud lẫn On-Premise.',
-      en: 'With 8+ years leading enterprise system operations and implementations across manufacturing, energy, banking, telecom, and retail, I focus on seamlessly connecting ERP, MES, WMS, Procurement, Smart HR, and BI Analytics across both Cloud and On-Premise environments.',
+      vi: 'Với hơn 10 năm quản lý vận hành và triển khai các hệ thống doanh nghiệp quy mô lớn trong sản xuất, năng lượng, ngân hàng, viễn thông và bán lẻ, tôi tập trung xây dựng kiến trúc kết nối liền mạch nhiều hệ thống (ERP, MES, WMS, Mua hàng, Nhân sự thông minh, Báo cáo BI) trên cả hạ tầng Cloud lẫn On-Premise.',
+      en: 'With 10+ years leading enterprise system operations and implementations across manufacturing, energy, banking, telecom, and retail, I focus on seamlessly connecting ERP, MES, WMS, Procurement, Smart HR, and BI Analytics across both Cloud and On-Premise environments.',
     },
     {
       vi: 'Bên cạnh sản xuất và chuỗi cung ứng (SAP S/4HANA/ECC, MES, Ariba, MM/SD/PP/WM/EWM/PS), tôi có kinh nghiệm triển khai quản lý nhân sự thông minh đa quốc gia (SuccessFactors RCM/ONB 2.0, HCM Time & Payroll), kết hợp tích hợp đa nền tảng (PI/PO, CIG, API/Middleware) và AI/tự động hóa giúp tuyển dụng nhanh hơn, vận hành tinh gọn và ra quyết định chính xác.',
@@ -82,7 +82,7 @@ export const profile: ProfileData = {
   ],
   stats: [
     {
-      value: '8+',
+      value: '10+',
       label: {
         vi: 'Năm quản lý vận hành & triển khai',
         en: 'Years in ops & implementation',
